@@ -1,0 +1,7 @@
+SweetAlert2:
+
+* Gestiona las interfaces de las alertas, alertas de éxito y error.
+
+* Sustituye los diálogos nativos del navegador.
+
+* Implementado mediante CDN para mostrar validaciones de formulario y mensajes de éxito y error.

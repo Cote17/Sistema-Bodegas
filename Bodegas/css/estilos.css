@@ -1,0 +1,441 @@
+html {
+    height: 100%;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #0A0647;
+    color: #ffffff;
+    height: 70px;
+    display: flex;
+    width: 100%;
+}
+
+footer {
+    background-color: #0A0647;
+    color: #ffffff;
+    margin-top: auto;
+    justify-content: center;
+    text-align: center;
+}
+
+.contenedor-index {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+/* Botones */
+
+
+/*Botón volver*/
+
+.btn-volver {
+    background-color: #9CD0FF;
+    color: #000000;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn-volver:hover {
+    background-color: #9CD0FF;
+    color: #ffffff;
+    border-color: #020202;
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(6, 4, 37, 0.3);
+}
+
+
+/*Botón Index*/
+
+.btn-lista {
+    display: inline-block;
+    width: fit-content;
+    background-color: #0A0647;
+    color: #ffffff;
+    padding: 20px 45px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 15px;
+    border: 3px solid #527a9b;
+    transition: all 0.3s ease;
+    box-shadow: 0 20px 50px rgba(6, 4, 37, 0.3);
+    cursor: pointer;
+    align-self: center;
+}
+
+.btn-lista:hover {
+    background-color: #FFEDA8;
+    color: #000000;
+    border-color: #553e20;
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(6, 4, 37, 0.3);
+}
+
+
+/*Botones Listar*/
+
+
+/*Botón filtrar*/
+
+.btn-filtrar {
+    background-color: #FFEDA8;
+    border: 3px solid #553e20;
+    padding: 10px;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-filtrar:hover {
+    background-color: #553e20;
+    color: #ffffff;
+    border: 3px solid #FFEDA8;
+    font-weight: bold;
+}
+
+
+/*Botón a agregar bodega*/
+
+.btn-añadir {
+    background-color: #0A0647;
+    color: #ffffff;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    border: 3px solid #527a9b;
+    font-size: 15px;
+}
+
+.btn-añadir:hover {
+    background-color: #FFEDA8;
+    color: #000000;
+    border-color: #553e20;
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(6, 4, 37, 0.3);
+}
+
+
+/*Botón editar*/
+
+.btn-editar {
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+    background-color: #fcef80;
+    color: #000000;
+    border: 1px solid #eece65;
+    margin-bottom: 10px;
+}
+
+.btn-editar:hover {
+    background-color: #eece65;
+    color: #ffffff;
+}
+
+
+/*Botón eliminar*/
+
+.btn-eliminar {
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+    background-color: #D14141;
+    border: 1px solid #080808;
+    color: #ffffff;
+}
+
+.btn-eliminar:hover {
+    background-color: #ff6565;
+    color: #000000;
+}
+
+
+/* Botón de agregar bodega */
+
+.btn-guardar {
+    width: 100%;
+    background-color: #8BE092;
+    padding: 10px;
+    border: 2px solid #27522B;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-guardar:hover {
+    background-color: #27522B;
+    color: #ffffff;
+    border: 2px solid #8BE092;
+    font-weight: bold;
+    transform: translateY(-10px);
+}
+
+
+/* Botón Cancelar */
+
+.btn-cancelar {
+    text-decoration: none;
+    background-color: #cac9c9;
+    color: #ffffff;
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.btn-cancelar:hover {
+    background-color: #DEDEDE;
+    color: #000000;
+    border: 3px solid #000000;
+    transform: translateY(10px);
+}
+
+
+/*Parte del filtro*/
+
+.form-filtro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-filtro label {
+    font-weight: bold;
+}
+
+.form-filtro select {
+    border: 3px solid #0A0647;
+    border-radius: 10px;
+    background-color: #ffffff;
+    font-weight: bold;
+    outline: none;
+}
+
+.form-filtro select option {
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.filtro {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    margin-top: 30px;
+}
+
+
+/*Tabla Listar*/
+
+.tabla-bodegas {
+    background-color: #dad9d8;
+    width: 80%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 3px solid #4d4b4b;
+}
+
+.tabla-bodegas thead {
+    background-color: #8585A1;
+}
+
+.tabla-bodegas th {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 3px solid #4d4b4b;
+    border-right: 3px solid #4d4b4b;
+}
+
+.tabla-bodegas td {
+    padding: 10px;
+    border-bottom: 3px solid #4d4b4b;
+    border-right: 3px solid #4d4b4b;
+}
+
+.tabla-bodegas tr:nth-child(even) {
+    background-color: #eeeeed;
+}
+
+.volver {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+}
+
+.mensaje-vacio {
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+/* Agregar Bodegas */
+
+.contenedor-formulario {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 50px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    border: 3px solid #000000;
+    margin-top: 20px;
+}
+
+.form-agregar label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.form-agregar input {
+    width: 100%;
+    border: 2px solid #dad9d8;
+    border-radius: 5px;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.form-agregar input:hover {
+    box-shadow: 0px 15px 10px rgba(24, 15, 110, 0.1);
+    border-color: #0A0647;
+}
+
+
+/* Editar bodegas */
+
+
+/* Formulario editar*/
+
+.form-editar label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.form-editar input {
+    width: 100%;
+    border: 2px solid #dad9d8;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.form-editar input:hover {
+    box-shadow: 0px 15px 10px rgba(24, 15, 110, 0.1);
+    border-color: #0A0647;
+}
+
+.checkbox {
+    border: 2px solid #dad9d8;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 10px 10px rgba(24, 15, 110, 0.1);
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.check input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    cursor: pointer;
+    accent-color: #747474;
+}
+
+.check span {
+    font-size: 15px;
+}
+
+.estado {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.estado label {
+    margin-bottom: 0;
+}
+
+.estado select {
+    border: 2px solid #747474;
+    border-radius: 10px;
+    font-weight: bold;
+    outline: none;
+}
+
+.estado select option {
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+/* Validacciones */
+
+.mensaje-error {
+    color: #dc3545;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 10px;
+    display: none;
+}
+
+.input-error {
+    border: 2px solid red !important;
+}
